@@ -7,7 +7,7 @@
 
 ### Club admin
 * `role: 11-20`
-* The same as in user
+* The same as in user 
 * Can approve the user's requests to link the player card to the account.
 * Can create a request for creating/continue player's license from his club.
 * Can create a request for transfer player from his club to the club.

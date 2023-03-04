@@ -30,6 +30,6 @@
 
 ### Superuser
 * `role: 99`
-* Like a God, but little more. 
+* Like a God, but a little bit less. 
 * Can do all things like other roles.
 * Can manage role portal admin.
